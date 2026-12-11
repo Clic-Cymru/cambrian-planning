@@ -24,8 +24,8 @@ const HolidayLetPlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="Holiday Let Planning Permission | Section 106 Experts | Cambrian Planning"
-        description="Expert planning consultants specialising in holiday let planning permissions in Wales. We navigate Section 106 agreements, CLEUDs, and changes of use."
+        title="Holiday Let Planning Permission Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Holiday let planning permission, Section 106 & change of use in North Wales."
         keywords="Holiday let planning permission Wales, Section 106 restrictions, change of use to holiday let, Certificate of Lawfulness holiday let Wales"
       />
       <PageHeader

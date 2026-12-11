@@ -5,6 +5,7 @@ import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import Accordion from '../components/ui/Accordion';
 import ProcessTimeline from '../components/ui/ProcessTimeline';
+import AreasWeCoverStrip from '../components/ui/AreasWeCoverStrip';
 
 const NewHousesPlanning: React.FC = () => {
   const housingTypes = [
@@ -56,9 +57,9 @@ const NewHousesPlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="New Build House Planning Permission Wales | Single to Multi-Unit | Cambrian Planning"
-        description="Professional planning support for new build homes and residential developments in Wales. We manage applications for single dwellings, replacement homes, and large housing schemes."
-        keywords="New house planning permission Wales, residential development Wales, single dwelling planning Wales, housing scheme planning permission, rural homes Wales, Welsh language statement Wales, housing mix statement, affordable housing statement"
+        title="Housing & Land Development Consultants North Wales"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Strategic planning for new housing developments and land schemes across North Wales."
+        keywords="Housing development consultant North Wales, land development consultants North Wales, new house planning permission Wales, residential development Wales"
       />
       <PageHeader
         title="New Houses & Residential Developments"
@@ -93,6 +94,8 @@ const NewHousesPlanning: React.FC = () => {
         title="Our Residential Planning Process"
         steps={processSteps}
       />
+
+      <AreasWeCoverStrip />
 
       <Contact />
     </>

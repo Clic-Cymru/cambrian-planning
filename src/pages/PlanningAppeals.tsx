@@ -95,9 +95,9 @@ const PlanningAppeals: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Appeals Specialists Wales | PEDW Appeals | Cambrian Planning"
-        description="Overturn your planning refusal with Cambrian Planning. Former local authority planners specialising in PEDW planning appeals, enforcement notices, and hearings across Wales."
-        keywords="Planning appeals specialists Wales, PEDW appeal, overturn planning refusal North Wales, appeal planning decision Wales, planning enforcement appeal PEDW, planning inspectorate Wales"
+        title="PEDW Planning Appeals Wales | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Specialist PEDW planning appeals and enforcement representation across North Wales."
+        keywords="PEDW planning appeals Wales, planning appeals specialists Wales, overturn planning refusal North Wales, planning inspectorate Wales"
       />
       <PageHeader
         title="Planning Appeals Specialists (PEDW Representation)"

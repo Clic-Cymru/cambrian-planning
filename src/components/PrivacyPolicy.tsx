@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import SEO from './SEO';
 import './PrivacyPolicy.css';
 
 const PrivacyPolicy: React.FC = () => {
@@ -7,7 +8,13 @@ const PrivacyPolicy: React.FC = () => {
   }, []);
 
   return (
-    <section className="privacy-section">
+    <>
+      <SEO
+        title="Privacy Policy | Cambrian Planning North Wales"
+        description="Read how Cambrian Planning and Development Ltd collects, uses, and protects your personal data under UK GDPR and the Data Protection Act 2018."
+        canonicalPath="/privacy-policy"
+      />
+      <section className="privacy-section">
       <div className="container">
         <div className="privacy-card">
           <h1 className="privacy-title">Privacy Policy</h1>
@@ -70,6 +77,7 @@ const PrivacyPolicy: React.FC = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 

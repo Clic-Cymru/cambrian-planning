@@ -28,8 +28,8 @@ const GreenInfrastructureStatements: React.FC = () => {
   return (
     <>
       <SEO
-        title="Green Infrastructure Statements Wales (PPW 12) | Cambrian Planning"
-        description="Need a Green Infrastructure Statement for your planning application in Wales? We provide expert assessments to ensure full compliance with PPW 12."
+        title="Green Infrastructure Statements Wales (PPW 12)"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Policy-compliant PPW 12 Green Infrastructure Statements for Welsh applications."
         keywords="Green Infrastructure Statement Wales, PPW 12 Green Infrastructure, planning consultant Green Infrastructure, step wise approach Wales"
       />
       <PageHeader

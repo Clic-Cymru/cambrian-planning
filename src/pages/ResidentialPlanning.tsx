@@ -6,6 +6,7 @@ import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import Accordion from '../components/ui/Accordion';
 import ProcessTimeline from '../components/ui/ProcessTimeline';
+import AreasWeCoverStrip from '../components/ui/AreasWeCoverStrip';
 
 const ResidentialPlanning: React.FC = () => {
   const residentialTypes = [
@@ -57,9 +58,9 @@ const ResidentialPlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="Residential Planning Wales | Homeowner Extensions & New Builds | Cambrian Planning"
-        description="Bespoke planning advice and application management for homeowners and self-builders in North Wales. Secure permission for extensions, replacement dwellings, and annexes."
-        keywords="Residential planning Wales, home extension planning permission, replacement dwellings North Wales, self build planning permission"
+        title="Residential Planning Permission North Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Securing residential planning permission for homes, extensions & annexes in North Wales."
+        keywords="Residential planning permission North Wales, home extension planning permission, replacement dwellings North Wales, self build planning permission"
       />
       <PageHeader
         title="Residential Planning Services for Homeowners"
@@ -94,6 +95,8 @@ const ResidentialPlanning: React.FC = () => {
         title="Our Residential Planning Process"
         steps={processSteps}
       />
+
+      <AreasWeCoverStrip />
 
       <Contact />
     </>

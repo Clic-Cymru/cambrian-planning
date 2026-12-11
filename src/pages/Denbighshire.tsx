@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { Tractor, FileText, Home, Mountain } from 'lucide-react';
 
 const Denbighshire: React.FC = () => {
@@ -37,13 +38,13 @@ const Denbighshire: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Denbighshire | Expert Town Planners | Cambrian Planning"
-        description="Local planning consultants in Denbighshire. We navigate the Local Development Plan, from rural enterprise dwellings to commercial developments."
-        keywords="Planning Consultant Denbighshire, Town planner Denbighshire, planning permission Denbighshire council, Denbighshire Local Development Plan"
+        title="Denbighshire Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Denbighshire planning consultants for LDP, housing, rural & commercial sites."
+        keywords="Denbighshire planning consultants, Planning Consultant Denbighshire, Town planner Denbighshire, Denbighshire Local Development Plan"
       />
       <PageHeader
-        title="Expert Planning Consultants in Denbighshire"
-        subtitle="Specialist guidance for rural, residential, and commercial planning in Denbighshire."
+        title="Denbighshire Planning Consultants"
+        subtitle="Specialist guidance for the Denbighshire Local Development Plan (LDP), rural, residential, and commercial sites."
       />
 
       <SplitSection
@@ -62,10 +63,11 @@ const Denbighshire: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services in Denbighshire</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Navigating rural development and planning constraints effectively.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Denbighshire Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Navigating the Denbighshire Local Development Plan (LDP) and rural constraints effectively.</p>
           </div>
           <ServiceCards cards={denbighshireServices} />
+          <LocationCoreLinks locationName="Denbighshire" />
         </div>
       </section>
 

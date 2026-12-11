@@ -89,8 +89,8 @@ const PlanningApplications: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Applications Wales | Full, Outline & Householder | Cambrian Planning"
-        description="Expert management of all types of planning applications in Wales. We handle full, outline, householder, and reserved matters applications from start to finish."
+        title="Planning Applications North Wales | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Full, outline & householder planning applications managed across North Wales."
         keywords="Planning Applications Wales, Full planning permission Wales, Outline planning application, Householder planning consent"
       />
       <PageHeader

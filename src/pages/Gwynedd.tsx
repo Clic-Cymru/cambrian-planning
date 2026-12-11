@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { Home, Tractor, MessageCircle, Scale } from 'lucide-react';
 
 const Gwynedd: React.FC = () => {
@@ -37,13 +38,13 @@ const Gwynedd: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Gwynedd | Expert Town Planners | Cambrian Planning"
-        description="Local planning consultants in Gwynedd. We navigate the Joint Local Development Plan, from holiday lets (post-Article 4) to agricultural ties. Get expert advice today."
-        keywords="Planning Consultant Gwynedd, Town planner Gwynedd, Gwynedd Article 4 quashed, planning permission Gwynedd council, Gwynedd Joint Local Development Plan"
+        title="Gwynedd Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Gwynedd planning consultants for JLDP, new housing, holiday lets & appeals."
+        keywords="Gwynedd planning consultants, Planning Consultant Gwynedd, Town planner Gwynedd, Gwynedd Joint Local Development Plan"
       />
       <PageHeader
-        title="Expert Planning Consultants in Gwynedd"
-        subtitle="Balancing the need for economic development with the protection of the Welsh language and stunning natural landscapes."
+        title="Gwynedd Planning Consultants"
+        subtitle="Navigating the Gwynedd Joint Local Development Plan (JLDP), Welsh language policies, and rural development."
       />
 
       <SplitSection
@@ -62,10 +63,11 @@ const Gwynedd: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services in Gwynedd</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Tailored planning solutions specifically for the Gwynedd region.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Gwynedd Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Tailored planning solutions specifically for the Gwynedd Joint Local Development Plan (JLDP) area.</p>
           </div>
           <ServiceCards cards={gwyneddServices} />
+          <LocationCoreLinks locationName="Gwynedd" />
         </div>
       </section>
 

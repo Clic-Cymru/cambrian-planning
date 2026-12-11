@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ProcessTimeline from '../components/ui/ProcessTimeline';
+import InsightsCallout from '../components/ui/InsightsCallout';
 
 const BarnConversionsWales: React.FC = () => {
   const processSteps = [
@@ -32,9 +33,9 @@ const BarnConversionsWales: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Barn Conversion Planning Permission in Wales (No Class Q) | Cambrian Planning"
-        description="Thinking of converting a barn in Wales? Learn why English 'Class Q' permitted development doesn't apply here and how to secure full planning permission instead."
-        keywords="Barn conversion planning permission Wales, Class Q Wales, converting agricultural buildings Wales, GPDO Wales"
+        title="Barn Conversion Planning Wales (No Class Q) | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Why English Class Q doesn't apply in Wales & how to win full planning permission."
+        keywords="Barn conversion planning permission Wales, Class Q Wales, converting agricultural buildings Wales, full planning permission barn Wales"
       />
       <PageHeader 
         title="Barn Conversions in Wales: Why 'Class Q' Doesn't Apply" 
@@ -57,7 +58,18 @@ const BarnConversionsWales: React.FC = () => {
 
       <section style={{ padding: '80px 0', backgroundColor: '#f9f9f9' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
-          <div style={{ textAlign: 'center', marginBottom: '50px' }}>
+          <InsightsCallout
+            variant="mid"
+            title="Start With a Barn Conversion Feasibility Appraisal & Architectural Plans"
+            description="Because Class Q does not apply in Wales, every barn conversion requires a full planning application backed by planning-compliant drawings. Before commissioning expensive surveys, let our Ex-Local Authority Principal Planner assess your building's policy prospects and coordinate the right architectural drawings."
+            links={[
+              { label: 'Architectural & Site Plans Drawn for Barn Conversions', to: '/services/plans-drawn' },
+              { label: 'Full Planning Applications Management in Wales', to: '/services/planning-applications' },
+              { label: 'Residential Planning Permission for Rural Homes', to: '/services/residential-planning' },
+            ]}
+          />
+
+          <div style={{ textAlign: 'center', marginBottom: '50px', marginTop: '40px' }}>
             <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>The Welsh Path to Conversion</h2>
             <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Securing permission is entirely possible, provided you follow the strict requirements of Planning Policy Wales.</p>
           </div>
@@ -70,6 +82,12 @@ const BarnConversionsWales: React.FC = () => {
               It's important to distinguish between converting an existing barn into an open-market home and building a <em>new</em> dwelling for an agricultural worker. If you need a home on your farm to manage the business, you may qualify under Technical Advice Note 6 (TAN 6), which is a separate and distinct planning pathway.
             </p>
           </div>
+
+          <InsightsCallout
+            variant="end"
+            title="Ready to Convert Your Barn or Develop Rural Land in North Wales?"
+            description="Whether you are converting a single stone barn into a home, planning multiple residential units, or need architectural plans drawn to satisfy local policy, we manage the entire process from feasibility appraisal to planning approval."
+          />
         </div>
       </section>
 

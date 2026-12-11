@@ -7,8 +7,8 @@ const ContactPage: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Contact Cambrian Planning | Town Planning Consultants"
-        description="Get in touch with Cambrian Planning for expert town planning advice in North Wales. Book your initial project assessment today."
+        title="Contact Cambrian Planning | North Wales Consultants"
+        description="Speak with an Ex-Local Authority Principal Planner with 30+ years' experience in North Wales. Call 01407 840 522 for a free initial project chat."
       />
       <PageHeader 
         title="Contact Cambrian Planning" 

@@ -91,9 +91,10 @@ const LostPlanningAppeal: React.FC = () => {
   return (
     <>
       <SEO
-        title="Lost a Planning Appeal? All Is Not Lost | Cambrian Planning Appeals Specialists"
-        description="Lost your planning appeal with PEDW in Wales? An appeal dismissal is rarely the end of the road. Discover your 4 strategic options and request an expert decision appraisal."
-        keywords="Lost planning appeal Wales, appeal dismissed PEDW, options after losing planning appeal, overturn planning refusal, planning appeal specialists Wales, Section 288 planning challenge Wales"
+        title="Lost a Planning Appeal in Wales? | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Review your PEDW appeal dismissal and explore strategic next steps across North Wales."
+        keywords="Lost planning appeal Wales, appeal dismissed PEDW, options after losing planning appeal, overturn planning refusal"
+        canonicalPath="/lost-a-planning-appeal"
       />
       
       <PageHeader

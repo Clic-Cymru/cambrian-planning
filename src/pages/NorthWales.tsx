@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { MapPin, Mountain, Waves, Building } from 'lucide-react';
 
 const NorthWales: React.FC = () => {
@@ -37,13 +38,13 @@ const NorthWales: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Planning Consultant North Wales | Expert Town Planners | Cambrian Planning"
-        description="Expert planning consultants serving all of North Wales. We navigate local development plans, rural planning, and heritage constraints across the region."
-        keywords="Planning Consultant North Wales, Town planner North Wales, planning permission North Wales, Welsh planning consultants"
+        title="North Wales Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience in North Wales. Strategic planning, residential, commercial & appeals advice."
+        keywords="North Wales planning consultants, Planning Consultant North Wales, Town planner North Wales, planning permission North Wales"
       />
       <PageHeader 
-        title="Expert Planning Consultants in North Wales" 
-        subtitle="Unparalleled local expertise to guide your project through the complexities of the Welsh planning system."
+        title="North Wales Planning Consultants" 
+        subtitle="Ex-Local Authority Principal Planner with 30+ years' experience guiding developments through the Welsh planning system."
       />
       
       <SplitSection 
@@ -62,10 +63,12 @@ const NorthWales: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Coverage Across North Wales</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Deep local knowledge for every planning authority.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Regional Coverage From Your North Wales Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Deep local knowledge for every planning authority and Local Development Plan.</p>
           </div>
           <ServiceCards cards={northWalesRegions} />
+
+          <LocationCoreLinks locationName="North Wales" />
 
           {/* Wider Coverage Callout */}
           <div style={{ 

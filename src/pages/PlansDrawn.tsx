@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
+import AreasWeCoverStrip from '../components/ui/AreasWeCoverStrip';
 import SplitSection from '../components/ui/SplitSection';
 import Accordion from '../components/ui/Accordion';
 import ProcessTimeline from '../components/ui/ProcessTimeline';
@@ -180,9 +181,10 @@ const PlansDrawn: React.FC = () => {
   return (
     <>
       <SEO
-        title="Plans Drawn Wales | Architectural, House & Site Plans | Cambrian Planning"
-        description="Professional architectural, house, and site plans prepared and expert-reviewed for planning approval in Wales. We coordinate drawings with trusted associates and review them to ensure the best chance of permission."
-        keywords="Plans drawn Wales, architectural plans Wales, house plans planning permission, site plans 1:500 1:1250, floor plans elevations Wales, Cambrian Planning architectural drawings, planning approval drawings, house extension drawings Wales"
+        title="Architectural Plans Drawn North Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Planning-ready architectural, house & site plans drawn and reviewed across North Wales."
+        keywords="Architectural plans North Wales, plans drawn Wales, house plans planning permission, site plans 1:500 1:1250, floor plans elevations North Wales"
+        canonicalPath="/services/plans-drawn"
       />
 
       <PageHeader
@@ -463,6 +465,8 @@ const PlansDrawn: React.FC = () => {
           <Accordion items={faqs} />
         </div>
       </section>
+
+      <AreasWeCoverStrip />
 
       {/* Contact Form Section */}
       <div id="contact">

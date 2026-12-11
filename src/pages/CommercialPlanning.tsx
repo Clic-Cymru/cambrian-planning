@@ -5,6 +5,7 @@ import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import Accordion from '../components/ui/Accordion';
 import ProcessTimeline from '../components/ui/ProcessTimeline';
+import AreasWeCoverStrip from '../components/ui/AreasWeCoverStrip';
 
 const CommercialPlanning: React.FC = () => {
   const commercialTypes = [
@@ -56,9 +57,9 @@ const CommercialPlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="Commercial Planning Wales | Change of Use & Retail | Cambrian Planning"
-        description="Strategic planning and development services for businesses, developers, and landowners in North Wales. From change of use to commercial new builds."
-        keywords="Commercial planning Wales, change of use planning permission, tourism development planning, retail planning Wales"
+        title="Commercial Planning Consultants North Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Strategic commercial planning, change of use & retail applications in North Wales."
+        keywords="Commercial planning consultants North Wales, change of use planning permission, tourism development planning, retail planning Wales"
       />
       <PageHeader
         title="Strategic Commercial Planning & Development Services"
@@ -93,6 +94,8 @@ const CommercialPlanning: React.FC = () => {
         title="Our Commercial Planning Process"
         steps={processSteps}
       />
+
+      <AreasWeCoverStrip />
 
       <Contact />
     </>

@@ -1,6 +1,7 @@
 
 import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
+import SEO from './components/SEO';
 import Hero from './components/Hero';
 import Services from './components/Services';
 import Contact from './components/Contact';
@@ -49,6 +50,12 @@ function App() {
         <Routes>
           <Route path="/" element={
             <>
+              <SEO
+                title="Planning & Development Consultants North Wales | Cambrian"
+                description="Ex-Local Authority Principal Planner with 30+ years' experience in North Wales. Expert planning applications, housing, commercial & architectural plans."
+                keywords="planning and development consultants North Wales, town planning North Wales, housing development consultant, residential planning permission, Cambrian Planning"
+                canonicalPath="/"
+              />
               <Hero />
               <Services />
               <Contact />

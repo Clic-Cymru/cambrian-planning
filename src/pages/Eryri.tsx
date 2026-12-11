@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { MapPin, PenTool, Home, Landmark } from 'lucide-react';
 
 const Eryri: React.FC = () => {
@@ -37,21 +38,21 @@ const Eryri: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Eryri (Snowdonia) | Expert Town Planners"
-        description="Specialist planning consultants for Eryri National Park. We navigate the National Park Authority's strict conservation, design, and holiday let policies."
-        keywords="Planning Consultant Eryri, Town planner Snowdonia National Park, planning permission Eryri, Snowdonia planning consultant"
+        title="Eryri (Snowdonia) Planning Consultants | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Specialist Eryri National Park planning consultants for LDP, heritage & homes."
+        keywords="Eryri planning consultants, Snowdonia planning consultants, Planning Consultant Eryri, Town planner Snowdonia National Park"
       />
       <PageHeader
-        title="Expert Planning Consultants in Eryri (Snowdonia) National Park"
-        subtitle="Unlocking development potential within Wales's most highly protected landscape."
+        title="Eryri (Snowdonia) Planning Consultants"
+        subtitle="Navigating the Eryri Local Development Plan (LDP) within Wales's most highly protected landscape."
       />
 
       <SplitSection
-        title="The Ultimate Planning Challenge"
+        title="Navigating the Eryri Local Development Plan (LDP)"
         subtitle="Precision and Policy Alignment"
         content={
           <>
-            <p style={{ marginBottom: '15px' }}>Eryri (Snowdonia) National Park operates as its own independent Local Planning Authority. It possesses the most restrictive planning environment in North Wales, driven by a statutory duty to conserve and enhance the natural beauty, wildlife, and cultural heritage of the area.</p>
+            <p style={{ marginBottom: '15px' }}>Eryri (Snowdonia) National Park Authority operates as its own independent Local Planning Authority under the Eryri Local Development Plan (LDP). It possesses the most restrictive planning environment in North Wales, driven by a statutory duty to conserve and enhance the natural beauty, wildlife, and cultural heritage of the area.</p>
             <p>Standard planning approaches simply will not work here. Stringent controls on design, materials, holiday accommodation, and rural development mean that poorly prepared applications are routinely refused. Success in Eryri requires absolute precision. We specialize in producing the high-level Design and Access Statements required to justify even minor developments, ensuring your proposal perfectly aligns with the Park's conservation objectives.</p>
           </>
         }
@@ -62,10 +63,11 @@ const Eryri: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services in Eryri</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Absolute precision for highly protected landscapes.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Eryri Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Absolute precision for Eryri National Park LDP applications.</p>
           </div>
           <ServiceCards cards={eryriServices} />
+          <LocationCoreLinks locationName="Eryri (Snowdonia) National Park" />
         </div>
       </section>
 

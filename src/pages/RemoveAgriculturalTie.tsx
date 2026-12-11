@@ -2,13 +2,14 @@ import React from 'react';
 import SEO from '../components/SEO';
 import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
+import InsightsCallout from '../components/ui/InsightsCallout';
 
 const RemoveAgriculturalTie: React.FC = () => {
   return (
     <>
       <SEO 
-        title="How to Remove an Agricultural Tie in Wales | Planning Guide | Cambrian"
-        description="A comprehensive guide on how to successfully remove an Agricultural Occupancy Condition (Agricultural Tie) in Wales. Learn the steps, marketing requirements, and pitfalls."
+        title="How to Remove an Agricultural Tie in Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Step-by-step guide to lifting an Agricultural Occupancy Condition in North Wales."
         keywords="How to remove an agricultural tie in Wales, Agricultural Occupancy Condition removal, lifting an agricultural tie, rural planning Wales"
       />
       <PageHeader 
@@ -28,6 +29,17 @@ const RemoveAgriculturalTie: React.FC = () => {
           <p style={{ fontSize: '1.1rem', lineHeight: '1.8', marginBottom: '20px' }}>
             Removing an agricultural tie is complex, but entirely achievable with the correct legal and planning strategy. At Cambrian Planning, we assess your specific circumstances to pursue one of two proven legal pathways:
           </p>
+
+          <InsightsCallout
+            variant="mid"
+            title="Book a Planning Feasibility Appraisal Before Applying"
+            description="A CLEUD is not always the right—or only—route. In many cases, a Section 73 full planning application, replacement dwelling proposal, or wider residential/land development strategy unlocks far greater value. We assess your site history and local policy before you commit."
+            links={[
+              { label: 'Full Planning Applications & Section 73 Strategy', to: '/services/planning-applications' },
+              { label: 'Residential Planning & Replacement Dwellings', to: '/services/residential-planning' },
+              { label: 'Architectural & Site Plans Drawn', to: '/services/plans-drawn' },
+            ]}
+          />
 
           <div style={{ backgroundColor: '#f9f9f9', padding: '30px', borderRadius: '8px', marginBottom: '40px' }}>
             <h3 style={{ color: 'var(--color-primary)', marginBottom: '15px' }}>1. The Certificate of Lawfulness (CLEUD)</h3>
@@ -49,6 +61,12 @@ const RemoveAgriculturalTie: React.FC = () => {
           <p style={{ fontSize: '1.1rem', lineHeight: '1.8', marginBottom: '40px' }}>
             Attempting to lift a tie without specialist advice is highly risky. If you try for a CLEUD and fail to provide sufficient evidence, you not only waste money but you alert the council to the breach, potentially triggering enforcement action. If you run a marketing campaign that doesn't exactly match the council's strict criteria, they will reject it, meaning you have wasted 12-18 months.
           </p>
+
+          <InsightsCallout
+            variant="end"
+            title="Unlocking Rural Property & Development Potential Across North Wales"
+            description="Beyond lifting occupancy conditions, we help rural landowners and homeowners secure full planning permission for extensions, replacement homes, barn conversions, and new housing plots—supported by planning-ready architectural drawings."
+          />
           
         </div>
       </section>

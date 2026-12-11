@@ -28,8 +28,8 @@ const RuralEnterpriseDwellings: React.FC = () => {
   return (
     <>
       <SEO
-        title="Rural Enterprise Dwellings Wales | TAN 6 Experts | Cambrian Planning"
-        description="Expert planning consultants for TAN 6 Rural Enterprise Dwellings in Wales. We build robust financial and functional cases for agricultural and forestry workers."
+        title="TAN 6 Rural Enterprise Dwellings Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Building robust TAN 6 financial & functional cases for farm dwellings in Wales."
         keywords="Rural enterprise dwelling Wales, TAN 6 planning permission, agricultural worker dwelling Wales, build house on farm Wales"
       />
       <PageHeader

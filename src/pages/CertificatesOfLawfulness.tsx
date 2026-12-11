@@ -23,8 +23,8 @@ const CertificatesOfLawfulness: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Certificates of Lawfulness Wales | CLEUD & CLOPUD | Cambrian Planning"
-        description="We secure Certificates of Lawful Existing Use or Development (CLEUD) and Proposed Use (CLOPUD) in Wales to legally certify your property rights."
+        title="Certificates of Lawfulness Wales | CLEUD & CLOPUD"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Secure CLEUD & CLOPUD Certificates of Lawfulness for properties in North Wales."
         keywords="Certificate of lawfulness Wales, CLEUD Wales, CLOPUD application, prove planning immunity"
       />
       <PageHeader 

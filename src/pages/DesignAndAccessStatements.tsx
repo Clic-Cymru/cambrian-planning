@@ -23,8 +23,8 @@ const DesignAndAccessStatements: React.FC = () => {
   return (
     <>
       <SEO 
-        title="Design and Access Statements Wales | Cambrian Planning"
-        description="Professional Design and Access Statements for planning applications in Wales. We provide compelling justifications for major developments and conservation areas."
+        title="Design & Access Statements Wales | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Persuasive Design and Access Statements for major & heritage projects in Wales."
         keywords="Design and access statement Wales, DAS planning application, major development planning Wales"
       />
       <PageHeader 

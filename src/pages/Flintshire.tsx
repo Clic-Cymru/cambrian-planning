@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { AlertCircle, TreePine, Building, FileSignature } from 'lucide-react';
 
 const Flintshire: React.FC = () => {
@@ -37,21 +38,21 @@ const Flintshire: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Flintshire | Expert Town Planners | Cambrian Planning"
-        description="Local planning consultants in Flintshire. We navigate the Local Development Plan, managing major applications, green infrastructure, and retrospective planning."
-        keywords="Planning Consultant Flintshire, Town planner Flintshire, planning permission Flintshire council, Flintshire Local Development Plan"
+        title="Flintshire Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Flintshire planning consultants for LDP, housing, commercial & greenbelt apps."
+        keywords="Flintshire planning consultants, Planning Consultant Flintshire, Town planner Flintshire, Flintshire Local Development Plan"
       />
       <PageHeader
-        title="Expert Planning Consultants in Flintshire"
-        subtitle="Guiding residential and commercial development through Flintshire's evolving planning landscape."
+        title="Flintshire Planning Consultants"
+        subtitle="Guiding residential and commercial applications through the Flintshire Local Development Plan (LDP)."
       />
 
       <SplitSection
-        title="Urban Growth and Enforcement Scrutiny"
+        title="Flintshire LDP Growth & Enforcement Scrutiny"
         subtitle="Proactive Planning in Flintshire"
         content={
           <>
-            <p style={{ marginBottom: '15px' }}>Flintshire bridges the gap between rural North Wales and the heavily urbanised North West of England. This dynamic creates intense pressure for housing and commercial development, leading to strict scrutiny of planning applications.</p>
+            <p style={{ marginBottom: '15px' }}>Flintshire bridges the gap between rural North Wales and the heavily urbanised North West of England. Under the Flintshire Local Development Plan (LDP), this dynamic creates intense pressure for housing and commercial development, leading to strict scrutiny of planning applications and Green Barrier boundaries.</p>
             <p>Flintshire County Council is particularly proactive in enforcement against unauthorised development, making retrospective applications and enforcement appeals a common challenge for property owners. Furthermore, all new developments must stringently adhere to national Green Infrastructure requirements. We build compelling, policy-led cases to protect your interests and secure permission.</p>
           </>
         }
@@ -62,10 +63,11 @@ const Flintshire: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services in Flintshire</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Proactive management and robust defence.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Flintshire Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Proactive Flintshire LDP management and robust defence.</p>
           </div>
           <ServiceCards cards={flintshireServices} />
+          <LocationCoreLinks locationName="Flintshire" />
         </div>
       </section>
 

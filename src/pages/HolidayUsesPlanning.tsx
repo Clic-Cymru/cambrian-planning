@@ -52,8 +52,8 @@ const HolidayUsesPlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="Holiday Uses Planning Permission Wales | Pods, Chalets & Caravans | Cambrian Planning"
-        description="Specialist planning support for holiday accommodation and glamping developments in Wales. Secure permission for pods, chalets, caravans, and conversions."
+        title="Glamping & Holiday Park Planning Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Planning permission for glamping pods, chalets & holiday parks in North Wales."
         keywords="Holiday uses planning Wales, glamping pod planning permission, holiday chalet planning Wales, caravan park planning permission Wales, barn conversions holiday use"
       />
       <PageHeader

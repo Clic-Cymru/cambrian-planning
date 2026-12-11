@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { MapPin, FileText, Waves, Tractor } from 'lucide-react';
 
 const Anglesey: React.FC = () => {
@@ -37,13 +38,13 @@ const Anglesey: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Isle of Anglesey | Town Planners | Cambrian Planning"
-        description="Expert planning consultants serving the Isle of Anglesey. We specialise in holiday let planning, agricultural ties, and coastal development under the JLDP."
-        keywords="Planning Consultant Anglesey, Town planner Isle of Anglesey, planning permission Anglesey council, Anglesey Joint Local Development Plan"
+        title="Anglesey Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 19 years at Anglesey Council & 30+ years' experience. Housing, rural, coastal & JLDP planning advice."
+        keywords="Anglesey planning consultants, Planning Consultant Anglesey, Town planner Isle of Anglesey, Anglesey Joint Local Development Plan"
       />
       <PageHeader
-        title="Expert Planning Consultants on the Isle of Anglesey"
-        subtitle="Navigating the Joint Local Development Plan to protect and enhance Anglesey's unique landscape."
+        title="Isle of Anglesey Planning Consultants"
+        subtitle="19 years of Anglesey County Council experience navigating the Joint Local Development Plan (JLDP) and AONB policies."
       />
 
       <SplitSection
@@ -62,10 +63,11 @@ const Anglesey: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services on Anglesey</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Navigating the strict JLDP requirements.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Anglesey Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Navigating the strict Anglesey &amp; Gwynedd Joint Local Development Plan (JLDP).</p>
           </div>
           <ServiceCards cards={angleseyServices} />
+          <LocationCoreLinks locationName="Isle of Anglesey" />
         </div>
       </section>
 

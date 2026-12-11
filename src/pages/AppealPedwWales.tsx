@@ -8,8 +8,8 @@ const AppealPedwWales: React.FC = () => {
   return (
     <>
       <SEO 
-        title="How to Appeal to PEDW | Planning Appeals Wales | Cambrian Planning"
-        description="Refused planning permission in Wales? Learn how to appeal to Planning and Environment Decisions Wales (PEDW) with our expert guide."
+        title="How to Appeal to PEDW Wales | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. How to appeal a planning refusal to PEDW in Wales and strengthen your appeal case."
         keywords="Appeal PEDW Wales, Planning Inspectorate Wales, planning appeal process Wales, refused planning permission Wales"
       />
       <PageHeader 

@@ -23,8 +23,8 @@ const AgriculturalTieRemoval: React.FC = () => {
   return (
     <>
       <SEO
-        title="Remove Agricultural Ties Wales | AOC Removal | Cambrian Planning"
-        description="Specialist town planners for the removal of Agricultural Occupancy Conditions (AOCs) in Wales. We manage CLEUD applications and Section 73 marketing exercises."
+        title="Remove Agricultural Ties Wales | AOC Removal | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Remove Agricultural Occupancy Conditions via CLEUD or Section 73 across Wales."
         keywords="Remove agricultural tie Wales, Agricultural Occupancy Condition removal, lift agricultural tie, CLEUD agricultural tie"
       />
       <PageHeader

@@ -24,8 +24,8 @@ const ListedBuildingConsent: React.FC = () => {
   return (
     <>
       <SEO
-        title="Listed Building Consent Wales | Heritage Planning | Cambrian Planning"
-        description="Specialist heritage planning consultants in North Wales. We manage Listed Building Consents and Heritage Impact Assessments for historic properties."
+        title="Listed Building Consent North Wales | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Listed Building Consents & Heritage Impact Assessments across North Wales."
         keywords="Listed building consent Wales, Heritage Impact Assessment Wales, conservation area planning North Wales"
       />
       <PageHeader

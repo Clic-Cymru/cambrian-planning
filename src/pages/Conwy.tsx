@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader';
 import Contact from '../components/Contact';
 import SplitSection from '../components/ui/SplitSection';
 import ServiceCards from '../components/ui/ServiceCards';
+import LocationCoreLinks from '../components/ui/LocationCoreLinks';
 import { Landmark, Building2, Scale } from 'lucide-react';
 
 const Conwy: React.FC = () => {
@@ -37,21 +38,21 @@ const Conwy: React.FC = () => {
   return (
     <>
       <SEO
-        title="Planning Consultant Conwy | Expert Town Planners | Cambrian Planning"
-        description="Expert planning consultants in Conwy. Specialising in coastal development, holiday let planning, and listed building consents across Conwy County Borough."
-        keywords="Planning Consultant Conwy, Town planner Conwy, planning permission Conwy council, Conwy Local Development Plan"
+        title="Conwy Planning Consultants | Cambrian Planning"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Conwy planning consultants for LDP, residential, holiday & listed properties."
+        keywords="Conwy planning consultants, Planning Consultant Conwy, Town planner Conwy, Conwy Local Development Plan"
       />
       <PageHeader
-        title="Expert Planning Consultants in Conwy"
-        subtitle="We balance coastal regeneration with strict environmental and heritage protections."
+        title="Conwy Planning Consultants"
+        subtitle="Navigating the Conwy Local Development Plan (LDP), coastal regeneration, and heritage protections."
       />
 
       <SplitSection
-        title="Navigating Coastal and Heritage Constraints"
+        title="Navigating Conwy LDP, Coastal & Heritage Constraints"
         subtitle="Strategic Planning in Conwy"
         content={
           <>
-            <p style={{ marginBottom: '15px' }}>Development in Conwy is heavily shaped by its unique geography and rich history. With extensive coastlines, national park boundaries, and sensitive rural landscapes, development requires careful planning alignment.</p>
+            <p style={{ marginBottom: '15px' }}>Development in Conwy is governed by the Conwy Local Development Plan (LDP) and shaped by its unique geography and rich history. With extensive coastlines, national park boundaries, and sensitive rural landscapes, development requires careful planning alignment.</p>
             <p>Furthermore, the county's rich history, including the walled town of Conwy (a World Heritage Site) and numerous conservation areas in Llandudno, means unauthorised alterations can lead to severe enforcement action. If your property is within a Conservation Area, your permitted development rights are significantly restricted. Even minor works like replacing windows or erecting a fence may require full planning permission.</p>
           </>
         }
@@ -62,10 +63,11 @@ const Conwy: React.FC = () => {
       <section style={{ padding: '80px 0', backgroundColor: '#f4f7f6' }}>
         <div className="container" style={{ maxWidth: '1000px', margin: '0 auto', padding: '0 15px' }}>
           <div style={{ textAlign: 'center', marginBottom: '50px' }}>
-            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Our Services in Conwy</h2>
-            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Authoritative guidance tailored to Conwy County Borough.</p>
+            <h2 style={{ fontSize: '2.5rem', color: 'var(--color-primary)' }}>Planning Services From Your Conwy Planning Consultants</h2>
+            <p style={{ color: '#666', fontSize: '1.1rem', marginTop: '15px' }}>Authoritative guidance tailored to the Conwy County Borough Local Development Plan.</p>
           </div>
           <ServiceCards cards={conwyServices} />
+          <LocationCoreLinks locationName="Conwy" />
         </div>
       </section>
 

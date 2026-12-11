@@ -23,8 +23,8 @@ const RetrospectivePlanning: React.FC = () => {
   return (
     <>
       <SEO
-        title="Retrospective Planning & Enforcement Appeals | Cambrian Planning"
-        description="Facing a planning enforcement notice in North Wales? We specialise in retrospective planning applications and enforcement appeals to legalise your development."
+        title="Retrospective Planning & Enforcement Wales | Cambrian"
+        description="Ex-Local Authority Principal Planner with 30+ years' experience. Retrospective planning applications & enforcement appeals across North Wales."
         keywords="Retrospective planning permission Wales, planning enforcement notice appeal, planning enforcement North Wales"
       />
       <PageHeader
