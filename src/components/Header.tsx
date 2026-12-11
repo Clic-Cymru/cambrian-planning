@@ -42,6 +42,8 @@ const Header: React.FC = () => {
           <img 
             src="/assets/images/Cambrian_Planning_Vector_AI_transparent.png" 
             alt="Cambrian Planning" 
+            width={907}
+            height={234}
             className="header-logo-img"
           />
         </Link>

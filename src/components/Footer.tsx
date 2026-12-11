@@ -13,12 +13,12 @@ const FooterColumn: React.FC<FooterColumnProps> = ({ title, children }) => {
 
   return (
     <div className={`footer-col ${isOpen ? 'is-open' : ''}`}>
-      <h4 className="footer-title" onClick={() => setIsOpen(!isOpen)}>
+      <h3 className="footer-title" onClick={() => setIsOpen(!isOpen)}>
         {title}
         <span className="mobile-only-icon">
           <ChevronDown size={18} />
         </span>
-      </h4>
+      </h3>
       <div className="footer-links-wrapper">
         <ul className="footer-links">
           {children}
@@ -38,6 +38,9 @@ const Footer: React.FC = () => {
             <img 
               src="/assets/images/Cambrian_Planning_Vector_AI_transparent.png" 
               alt="Cambrian Planning Logo" 
+              width={907}
+              height={234}
+              loading="lazy"
               className="footer-brand-logo"
             />
             <p className="footer-description">
@@ -76,7 +79,7 @@ const Footer: React.FC = () => {
             <li><Link to="/areas-we-cover/flintshire">Flintshire</Link></li>
             <li><Link to="/areas-we-cover/wrexham">Wrexham</Link></li>
             <li><Link to="/areas-we-cover/eryri-snowdonia-national-park">Eryri National Park</Link></li>
-            <li style={{ fontSize: '0.82rem', color: '#888', fontStyle: 'italic', paddingTop: '8px', lineHeight: '1.4' }}>
+            <li style={{ fontSize: '0.82rem', color: '#cbd5e0', fontStyle: 'italic', paddingTop: '8px', lineHeight: '1.4' }}>
               Plus the rest of Wales &amp; North West England for select projects.
             </li>
           </FooterColumn>

@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "name": "Cambrian Planning and Development Ltd",
+  "description": "Independent town planning and development consultancy in North Wales, led by an Ex-Local Authority Principal Planner with 30+ years' experience.",
+  "url": "https://cambrianplanning.co.uk/",
+  "contact": {
+    "email": "mark@cambrianplanning.co.uk",
+    "telephone": "+441407840522",
+    "url": "https://cambrianplanning.co.uk/contact-us"
+  },
+  "resources": [
+    {
+      "type": "llms-txt",
+      "url": "https://cambrianplanning.co.uk/llms.txt",
+      "description": "Structured Markdown overview of Cambrian Planning services, regional coverage, and guides for AI agents."
+    },
+    {
+      "type": "sitemap",
+      "url": "https://cambrianplanning.co.uk/sitemap.xml",
+      "description": "XML sitemap of all public pages on cambrianplanning.co.uk."
+    },
+    {
+      "type": "robots-txt",
+      "url": "https://cambrianplanning.co.uk/robots.txt",
+      "description": "Crawler directives for search engines and AI agents."
+    }
+  ]
+}

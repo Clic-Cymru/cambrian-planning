@@ -1,4 +1,5 @@
 
+import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import SEO from './components/SEO';
@@ -7,39 +8,39 @@ import Services from './components/Services';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
-import PrivacyPolicy from './components/PrivacyPolicy';
-// import CaseStudies from './pages/CaseStudies';
-import ContactPage from './pages/ContactPage';
-import HolidayLetPlanning from './pages/HolidayLetPlanning';
-import PlanningApplications from './pages/PlanningApplications';
-import ResidentialPlanning from './pages/ResidentialPlanning';
-import CommercialPlanning from './pages/CommercialPlanning';
-import AgriculturalTieRemoval from './pages/AgriculturalTieRemoval';
-import RuralEnterpriseDwellings from './pages/RuralEnterpriseDwellings';
-import ListedBuildingConsent from './pages/ListedBuildingConsent';
-import GreenInfrastructureStatements from './pages/GreenInfrastructureStatements';
-import DesignAndAccessStatements from './pages/DesignAndAccessStatements';
-import RetrospectivePlanning from './pages/RetrospectivePlanning';
-import PlanningAppeals from './pages/PlanningAppeals';
-import CertificatesOfLawfulness from './pages/CertificatesOfLawfulness';
-import Gwynedd from './pages/Gwynedd';
-import Conwy from './pages/Conwy';
-import BarnConversionsWales from './pages/BarnConversionsWales';
-import RemoveAgriculturalTie from './pages/RemoveAgriculturalTie';
-import NorthWales from './pages/NorthWales';
-import Denbighshire from './pages/Denbighshire';
-import Flintshire from './pages/Flintshire';
-import Wrexham from './pages/Wrexham';
-import Anglesey from './pages/Anglesey';
-import Eryri from './pages/Eryri';
-import Article4GwyneddExplained from './pages/Article4GwyneddExplained';
-import GreenInfrastructureStatementGuide from './pages/GreenInfrastructureStatementGuide';
-import AppealPedwWales from './pages/AppealPedwWales';
-import HolidayUsesPlanning from './pages/HolidayUsesPlanning';
-import NewHousesPlanning from './pages/NewHousesPlanning';
-import LostPlanningAppeal from './pages/LostPlanningAppeal';
-import PlansDrawn from './pages/PlansDrawn';
 import './index.css';
+
+const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const HolidayLetPlanning = lazy(() => import('./pages/HolidayLetPlanning'));
+const PlanningApplications = lazy(() => import('./pages/PlanningApplications'));
+const ResidentialPlanning = lazy(() => import('./pages/ResidentialPlanning'));
+const CommercialPlanning = lazy(() => import('./pages/CommercialPlanning'));
+const AgriculturalTieRemoval = lazy(() => import('./pages/AgriculturalTieRemoval'));
+const RuralEnterpriseDwellings = lazy(() => import('./pages/RuralEnterpriseDwellings'));
+const ListedBuildingConsent = lazy(() => import('./pages/ListedBuildingConsent'));
+const GreenInfrastructureStatements = lazy(() => import('./pages/GreenInfrastructureStatements'));
+const DesignAndAccessStatements = lazy(() => import('./pages/DesignAndAccessStatements'));
+const RetrospectivePlanning = lazy(() => import('./pages/RetrospectivePlanning'));
+const PlanningAppeals = lazy(() => import('./pages/PlanningAppeals'));
+const CertificatesOfLawfulness = lazy(() => import('./pages/CertificatesOfLawfulness'));
+const Gwynedd = lazy(() => import('./pages/Gwynedd'));
+const Conwy = lazy(() => import('./pages/Conwy'));
+const BarnConversionsWales = lazy(() => import('./pages/BarnConversionsWales'));
+const RemoveAgriculturalTie = lazy(() => import('./pages/RemoveAgriculturalTie'));
+const NorthWales = lazy(() => import('./pages/NorthWales'));
+const Denbighshire = lazy(() => import('./pages/Denbighshire'));
+const Flintshire = lazy(() => import('./pages/Flintshire'));
+const Wrexham = lazy(() => import('./pages/Wrexham'));
+const Anglesey = lazy(() => import('./pages/Anglesey'));
+const Eryri = lazy(() => import('./pages/Eryri'));
+const Article4GwyneddExplained = lazy(() => import('./pages/Article4GwyneddExplained'));
+const GreenInfrastructureStatementGuide = lazy(() => import('./pages/GreenInfrastructureStatementGuide'));
+const AppealPedwWales = lazy(() => import('./pages/AppealPedwWales'));
+const HolidayUsesPlanning = lazy(() => import('./pages/HolidayUsesPlanning'));
+const NewHousesPlanning = lazy(() => import('./pages/NewHousesPlanning'));
+const LostPlanningAppeal = lazy(() => import('./pages/LostPlanningAppeal'));
+const PlansDrawn = lazy(() => import('./pages/PlansDrawn'));
 
 function App() {
   return (
@@ -47,7 +48,8 @@ function App() {
       <Header />
       <ScrollToTop />
       <main>
-        <Routes>
+        <Suspense fallback={<div style={{ minHeight: '60vh' }} />}>
+          <Routes>
           <Route path="/" element={
             <>
               <SEO
@@ -101,8 +103,9 @@ function App() {
           <Route path="/lost-a-planning-appeal" element={<LostPlanningAppeal />} />
           <Route path="/insights/lost-a-planning-appeal" element={<LostPlanningAppeal />} />
 
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-        </Routes>
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          </Routes>
+        </Suspense>
       </main>
       <Footer />
     </div>

@@ -89,7 +89,7 @@ const Services: React.FC = () => {
   return (
     <>
       {/* Intro Parallax Break - All Scopes */}
-      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans-scaled.jpg')", padding: '160px 0' }}>
+      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans-scaled.webp')", padding: '160px 0' }}>
         <div className="bg-overlay"></div>
         <div className="container text-center bg-content">
           <h2 className="parallax-title" style={{ fontSize: '42px', color: '#fff', display: 'inline-block', borderBottom: '4px solid #FF3F5F', paddingBottom: '15px' }}>ALL SCOPES OF PROJECT UNDERTAKEN</h2>
@@ -114,7 +114,7 @@ const Services: React.FC = () => {
       </section>
 
       {/* Parallax Break 1 */}
-      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans2-scaled.jpg')", padding: '160px 0' }}>
+      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans2-scaled.webp')", padding: '160px 0' }}>
         <div className="bg-overlay"></div>
         <div className="container text-center bg-content">
           <h2 className="parallax-title" style={{ fontSize: '42px', color: '#fff', display: 'inline-block', borderBottom: '4px solid #FF3F5F', paddingBottom: '15px' }}>RESIDENTIAL &amp; COMMERCIAL PROJECTS</h2>
@@ -134,7 +134,7 @@ const Services: React.FC = () => {
             <p>The planning process can be opaque, frustrating, and financially draining when handled incorrectly. Our purpose is to remove this uncertainty. We act as your advocates, translating complex legislation into clear, actionable strategies.</p>
           </>
         }
-        imageSrc="/assets/images/upscaled_mark-davies.png"
+        imageSrc="/assets/images/upscaled_mark-davies.webp"
         imageAlt="Mark Davies, Principal Planner"
       />
 
@@ -155,7 +155,7 @@ const Services: React.FC = () => {
       </section>
       
       {/* Call us NOW on Parallax 3 */}
-      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans3-scaled.jpg')", padding: '160px 0' }}>
+      <section className="bg-parallax" style={{ backgroundImage: "url('/assets/images/plans3-scaled.webp')", padding: '160px 0' }}>
         <div className="bg-overlay" style={{backgroundColor: 'rgba(0,0,0,0.5)'}}></div>
         <div className="container text-center bg-content">
           <h2 className="parallax-title" style={{ fontSize: '42px', color: '#fff', display: 'inline-block', borderBottom: '4px solid #FF3F5F', paddingBottom: '15px' }}>Call us NOW on <a href="tel:01407840522" style={{color: 'inherit', textDecoration: 'underline'}}>01407 840 522</a> for a completely no-obligation chat about your plans</h2>

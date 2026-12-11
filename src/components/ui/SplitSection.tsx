@@ -38,7 +38,15 @@ const SplitSection: React.FC<SplitSectionProps> = ({
           </div>
         </div>
         <div style={{ flex: '1 1 400px', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 20px 40px rgba(0,0,0,0.1)', backgroundColor: imageObjectFit === 'contain' ? '#fff' : 'transparent', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-          <img src={imageSrc} alt={imageAlt} style={{ width: '100%', height: '100%', objectFit: imageObjectFit, display: 'block', minHeight: '400px', padding: imageObjectFit === 'contain' ? '40px' : '0' }} />
+          <img
+            src={imageSrc}
+            alt={imageAlt}
+            width={800}
+            height={600}
+            loading="lazy"
+            decoding="async"
+            style={{ width: '100%', height: 'auto', objectFit: imageObjectFit, display: 'block', minHeight: '400px', padding: imageObjectFit === 'contain' ? '40px' : '0' }}
+          />
         </div>
       </div>
     </section>

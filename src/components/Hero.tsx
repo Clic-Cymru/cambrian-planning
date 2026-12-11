@@ -7,11 +7,25 @@ const Hero: React.FC = () => {
     <section id="home" className="hero-section">
       {/* Top Banner Image Area */}
       <div className="hero-banner bg-parallax">
-        <div className="hero-bg-image"></div>
+        <div className="hero-bg-image">
+          <img
+            src="/assets/images/snowdonia-2992744_1920.webp"
+            alt=""
+            aria-hidden="true"
+            width={1600}
+            height={1066}
+            fetchPriority="high"
+            decoding="async"
+            className="hero-bg-img"
+          />
+        </div>
         <div className="hero-logo-center bg-content">
           <img 
             src="/assets/images/Cambrian_Planning_Vector_AI_transparent.png" 
             alt="Cambrian Planning" 
+            width={907}
+            height={234}
+            fetchPriority="high"
             className="main-banner-logo"
           />
         </div>
@@ -38,7 +52,7 @@ const Hero: React.FC = () => {
               <div className="hero-card-icon">
                 <Map size={48} color="var(--color-primary)" />
               </div>
-              <h3>Planning in Wales Requires Specialist Knowledge</h3>
+              <h2>Planning in Wales Requires Specialist Knowledge</h2>
               <p>The Welsh planning system is distinct and heavily regulated. Policies such as Planning Policy Wales (PPW) and local development plans dictate strict rules on green infrastructure, holiday accommodation, and rural development.</p>
               <p>Applying a generic approach or relying on English planning precedents often leads to costly refusals and delays. You need consultants who understand the intricacies of Local Planning Authorities in Wales.</p>
             </div>
@@ -47,7 +61,7 @@ const Hero: React.FC = () => {
               <div className="hero-card-icon">
                 <ShieldCheck size={48} color="var(--color-primary)" />
               </div>
-              <h3>Your Local Authority on Town Planning</h3>
+              <h2>Your Local Authority on Town Planning</h2>
               <p>At Cambrian Planning, we exclusively navigate the Welsh planning landscape. We understand exactly what local authorities and PEDW (Planning and Environment Decisions Wales) require.</p>
               <p>Whether you are a landowner seeking to lift an agricultural tie or a developer managing a complex greenfield site, we provide pragmatic, authoritative advice that delivers results.</p>
             </div>
@@ -58,7 +72,7 @@ const Hero: React.FC = () => {
               <PhoneCall size={32} color="white" />
             </div>
             <div className="cta-content">
-              <h3>Ready to discuss your project?</h3>
+              <h2>Ready to discuss your project?</h2>
               <p>Call us for a completely no-obligation chat or send us a message below.</p>
             </div>
             <a href="tel:01407840522" className="btn-primary cta-btn">01407 840 522</a>
